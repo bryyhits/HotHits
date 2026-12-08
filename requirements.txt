@@ -1,0 +1,6 @@
+opencv-python-headless
+streamlit
+pillow
+imagehash
+numpy
+requests
